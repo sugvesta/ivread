@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-family: 'Nunito', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 min-h-screen;
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+  }
+
+  /* Hebrew text – isolation bidi pour éviter la contamination RTL dans le texte français */
+  [lang="he"],
+  .hebrew,
+  .rtl {
+    direction: rtl;
+    unicode-bidi: isolate;
+    font-family: 'Arial Hebrew', 'David', Arial, sans-serif;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-3xl shadow-xl overflow-hidden;
+  }
+
+  .btn-primary {
+    @apply bg-purple-600 hover:bg-purple-700 active:scale-95 text-white font-bold py-3 px-6
+           rounded-full shadow-lg transition-all duration-150 cursor-pointer select-none;
+  }
+
+  .btn-success {
+    @apply bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-bold py-3 px-6
+           rounded-full shadow-lg transition-all duration-150 cursor-pointer select-none;
+  }
+
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 active:scale-95 text-white font-bold py-3 px-6
+           rounded-full shadow-lg transition-all duration-150 cursor-pointer select-none;
+  }
+
+  .letter-display {
+    font-family: 'Arial Hebrew', 'David', Arial, sans-serif;
+    font-size: clamp(3rem, 10vw, 6rem);
+    line-height: 1;
+    direction: rtl;
+    unicode-bidi: isolate;
+  }
+
+  .hebrew-text {
+    font-family: 'Arial Hebrew', 'David', Arial, sans-serif;
+    direction: rtl;
+    unicode-bidi: isolate;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-white/30 rounded-full; }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+
+  .glass {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+
+  .glow {
+    box-shadow: 0 0 20px rgba(99, 179, 237, 0.4);
+  }
+
+  .tap-highlight-none {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Page transition */
+.page-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.3s ease;
+}
+
+/* Star animation */
+@keyframes starBurst {
+  0% { transform: scale(0) rotate(0deg); opacity: 1; }
+  50% { transform: scale(1.5) rotate(180deg); opacity: 1; }
+  100% { transform: scale(1) rotate(360deg); opacity: 1; }
+}
+
+.star-burst {
+  animation: starBurst 0.5s ease-out forwards;
+}

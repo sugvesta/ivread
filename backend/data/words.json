@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "word": "אַבָּא",
+    "transliteration": "aba",
+    "meaning": "dad",
+    "emoji": "👨",
+    "level": 1,
+    "audio_url": "/audio/words/aba.mp3"
+  },
+  {
+    "id": 2,
+    "word": "אִמָּא",
+    "transliteration": "ima",
+    "meaning": "mom",
+    "emoji": "👩",
+    "level": 1,
+    "audio_url": "/audio/words/ima.mp3"
+  },
+  {
+    "id": 3,
+    "word": "מַיִם",
+    "transliteration": "mayim",
+    "meaning": "water",
+    "emoji": "💧",
+    "level": 1,
+    "audio_url": "/audio/words/mayim.mp3"
+  },
+  {
+    "id": 4,
+    "word": "בַּיִת",
+    "transliteration": "bayit",
+    "meaning": "house",
+    "emoji": "🏠",
+    "level": 1,
+    "audio_url": "/audio/words/bayit.mp3"
+  },
+  {
+    "id": 5,
+    "word": "שָׁלוֹם",
+    "transliteration": "shalom",
+    "meaning": "hello / peace",
+    "emoji": "✌️",
+    "level": 1,
+    "audio_url": "/audio/words/shalom.mp3"
+  },
+  {
+    "id": 6,
+    "word": "יֶלֶד",
+    "transliteration": "yeled",
+    "meaning": "boy",
+    "emoji": "👦",
+    "level": 1,
+    "audio_url": "/audio/words/yeled.mp3"
+  },
+  {
+    "id": 7,
+    "word": "יַלְדָּה",
+    "transliteration": "yalda",
+    "meaning": "girl",
+    "emoji": "👧",
+    "level": 1,
+    "audio_url": "/audio/words/yalda.mp3"
+  },
+  {
+    "id": 8,
+    "word": "כֶּלֶב",
+    "transliteration": "kelev",
+    "meaning": "dog",
+    "emoji": "🐕",
+    "level": 2,
+    "audio_url": "/audio/words/kelev.mp3"
+  },
+  {
+    "id": 9,
+    "word": "חָתוּל",
+    "transliteration": "khatul",
+    "meaning": "cat",
+    "emoji": "🐱",
+    "level": 2,
+    "audio_url": "/audio/words/khatul.mp3"
+  },
+  {
+    "id": 10,
+    "word": "סֵפֶר",
+    "transliteration": "sefer",
+    "meaning": "book",
+    "emoji": "📚",
+    "level": 2,
+    "audio_url": "/audio/words/sefer.mp3"
+  },
+  {
+    "id": 11,
+    "word": "תַּפּוּחַ",
+    "transliteration": "tapuakh",
+    "meaning": "apple",
+    "emoji": "🍎",
+    "level": 2,
+    "audio_url": "/audio/words/tapuakh.mp3"
+  },
+  {
+    "id": 12,
+    "word": "שֶׁמֶשׁ",
+    "transliteration": "shemesh",
+    "meaning": "sun",
+    "emoji": "☀️",
+    "level": 2,
+    "audio_url": "/audio/words/shemesh.mp3"
+  },
+  {
+    "id": 13,
+    "word": "יָד",
+    "transliteration": "yad",
+    "meaning": "hand",
+    "emoji": "✋",
+    "level": 1,
+    "audio_url": "/audio/words/yad.mp3"
+  },
+  {
+    "id": 14,
+    "word": "רֶגֶל",
+    "transliteration": "regel",
+    "meaning": "foot",
+    "emoji": "🦶",
+    "level": 2,
+    "audio_url": "/audio/words/regel.mp3"
+  },
+  {
+    "id": 15,
+    "word": "עַיִן",
+    "transliteration": "ayin",
+    "meaning": "eye",
+    "emoji": "👁️",
+    "level": 2,
+    "audio_url": "/audio/words/ayin.mp3"
+  },
+  {
+    "id": 16,
+    "word": "לֶחֶם",
+    "transliteration": "lechem",
+    "meaning": "bread",
+    "emoji": "🍞",
+    "level": 2,
+    "audio_url": "/audio/words/lechem.mp3"
+  },
+  {
+    "id": 17,
+    "word": "פֶּרַח",
+    "transliteration": "perach",
+    "meaning": "flower",
+    "emoji": "🌸",
+    "level": 2,
+    "audio_url": "/audio/words/perach.mp3"
+  },
+  {
+    "id": 18,
+    "word": "שָׁמַיִם",
+    "transliteration": "shamayim",
+    "meaning": "sky / heaven",
+    "emoji": "☁️",
+    "level": 3,
+    "audio_url": "/audio/words/shamayim.mp3"
+  },
+  {
+    "id": 19,
+    "word": "אֲנִי",
+    "transliteration": "ani",
+    "meaning": "I / me",
+    "emoji": "🙋",
+    "level": 1,
+    "audio_url": "/audio/words/ani.mp3"
+  },
+  {
+    "id": 20,
+    "word": "אוֹהֵב",
+    "transliteration": "ohev",
+    "meaning": "loves",
+    "emoji": "❤️",
+    "level": 3,
+    "audio_url": "/audio/words/ohev.mp3"
+  }
+]

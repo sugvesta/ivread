@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "sentence": "אַבָּא בָּא",
+    "transliteration": "aba ba",
+    "meaning": "Dad is coming",
+    "emoji": "👨",
+    "level": 1,
+    "audio_url": "/audio/sentences/aba_ba.mp3"
+  },
+  {
+    "id": 2,
+    "sentence": "אֲנִי קוֹרֵא",
+    "transliteration": "ani kore",
+    "meaning": "I am reading",
+    "emoji": "📖",
+    "level": 1,
+    "audio_url": "/audio/sentences/ani_kore.mp3"
+  },
+  {
+    "id": 3,
+    "sentence": "הַכֶּלֶב רָץ",
+    "transliteration": "ha-kelev rats",
+    "meaning": "The dog runs",
+    "emoji": "🐕",
+    "level": 2,
+    "audio_url": "/audio/sentences/ha_kelev_rats.mp3"
+  },
+  {
+    "id": 4,
+    "sentence": "יֵשׁ לִי חָתוּל",
+    "transliteration": "yesh li khatul",
+    "meaning": "I have a cat",
+    "emoji": "🐱",
+    "level": 2,
+    "audio_url": "/audio/sentences/yesh_li_khatul.mp3"
+  },
+  {
+    "id": 5,
+    "sentence": "הַשֶּׁמֶשׁ זוֹרַחַת",
+    "transliteration": "ha-shemesh zorakhat",
+    "meaning": "The sun is shining",
+    "emoji": "☀️",
+    "level": 3,
+    "audio_url": "/audio/sentences/ha_shemesh.mp3"
+  },
+  {
+    "id": 6,
+    "sentence": "אֲנִי אוֹהֵב אוֹתְךָ",
+    "transliteration": "ani ohev otkha",
+    "meaning": "I love you",
+    "emoji": "❤️",
+    "level": 3,
+    "audio_url": "/audio/sentences/ani_ohev.mp3"
+  },
+  {
+    "id": 7,
+    "sentence": "הַיֶּלֶד אוֹכֵל תַּפּוּחַ",
+    "transliteration": "ha-yeled okhel tapuakh",
+    "meaning": "The boy eats an apple",
+    "emoji": "🍎",
+    "level": 3,
+    "audio_url": "/audio/sentences/ha_yeled_okhel.mp3"
+  },
+  {
+    "id": 8,
+    "sentence": "שָׁלוֹם לְכֻלָּם",
+    "transliteration": "shalom le-kulam",
+    "meaning": "Hello everyone",
+    "emoji": "✌️",
+    "level": 2,
+    "audio_url": "/audio/sentences/shalom_lekulam.mp3"
+  }
+]
